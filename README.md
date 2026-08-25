@@ -9,7 +9,7 @@ claude plugin marketplace add sciencebased/business-english-coach
 claude plugin install business-english-coach@sciencebased-plugins
 ```
 
-Ask Claude to improve any workplace message, or invoke `/business-english-coach`.
+Ask Claude to improve any workplace message, or invoke `/business-english-coach:business-english-coach`.
 
 For local development:
 
