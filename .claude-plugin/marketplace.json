@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "sciencebased-plugins",
+  "owner": {
+    "name": "sciencebased",
+    "email": "joaseb90877@gmail.com",
+    "url": "https://github.com/sciencebased"
+  },
+  "description": "Claude Code plugins by sciencebased.",
+  "plugins": [
+    {
+      "name": "business-english-coach",
+      "source": "./business-english-coach-plugin",
+      "description": "Refines workplace English and gives concise coaching on naturalness, tone, and cultural fit.",
+      "version": "1.0.0",
+      "author": {
+        "name": "sciencebased",
+        "email": "joaseb90877@gmail.com"
+      }
+    }
+  ]
+}
