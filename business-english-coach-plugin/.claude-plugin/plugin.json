@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "business-english-coach",
+  "displayName": "Business English Coach",
+  "version": "1.0.0",
+  "description": "Refines workplace English and gives concise coaching on naturalness, tone, and cultural fit.",
+  "author": {
+    "name": "joan-rocketeer"
+  },
+  "keywords": ["business-english", "workplace-writing", "communication"]
+}
