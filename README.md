@@ -2,6 +2,8 @@
 
 A Claude Code plugin that refines workplace English and gives concise coaching on naturalness, tone, and cultural fit.
 
+![Business English Coach example](images/business_english_coach.png)
+
 ## Use
 
 ```bash
